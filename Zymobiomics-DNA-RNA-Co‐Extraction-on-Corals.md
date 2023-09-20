@@ -10,7 +10,7 @@ Before you begin:
 * i.  Take out DNA HS Qubit working solution from 4°C.
 * ii. Defrost samples to be extracted, these are stable at RT in DNA/RNA Shield.
 
-Sample Processing/Nucleic Acid Extraction
+### Sample Processing/Nucleic Acid Extraction
 
 1.	Transfer entire liquid sample into a lysis tube and secure in a high-speed bead beater fitted with a 2 ml tube holder assembly (e.g., Vortex attachment). Process at maximum speed for 40 minutes. 
 
