@@ -1,4 +1,8 @@
 # Culture Media
+***
+
+
+# Culture Protocols
 ## Nucleic Acids Extraction
 * [Coral DNA Extraction Protocol](https://github.com/IBEMicrobeHub/culturing/wiki/Coral-DNA-Extraction-Protocol)
 * [DNA Extraction for Paraffin Embedded Coral Tissue Block](https://github.com/IBEMicrobeHub/culturing/wiki/DNA-Extraction-for-Paraffin-Embedded-Coral-Tissue-Block)
@@ -10,10 +14,6 @@
 * [Whole Genome Amplification](https://github.com/IBEMicrobeHub/culturing/wiki/Whole-Genome-Amplification)
 * [Zymo Plant Seed Microprep kit](https://github.com/IBEMicrobeHub/culturing/wiki/Zymo-Plant-Seed-Microprep-kit)
 * [Zymobiomics DNA/RNA Co-Extraction on Corals](https://github.com/IBEMicrobeHub/culturing/wiki/Zymobiomics-DNA-RNA-Co%E2%80%90Extraction-on-Corals)
-***
-
-
-# Culture Protocols
 ***
 
 
