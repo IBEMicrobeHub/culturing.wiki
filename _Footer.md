@@ -1,1 +1,0 @@
-Structure the protocol (not done)
