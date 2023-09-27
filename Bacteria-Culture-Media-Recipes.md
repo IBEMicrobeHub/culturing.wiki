@@ -1,34 +1,55 @@
 #### Coral Media
 _Take as much coral tissue as possible, add 7.5g of agarose, fill to 400mL with PBS 1x. The following is an example:_
-* PBS 1X.................................................................390mL
-* Agarose.................................................................7.5g
-* Coral Tissue............................................................10mL
+| Elements      | Amounts       | 
+| ------------- |:-------------:| 
+|PBS 1X         | 390 mL        | 
+|Agarose        | 7,5 g         | 
+|Coral Tissue   | 10 mL         | 
 
 #### Half Concentrated Marine Agar
-* MilliQ Water...........................................................500mL
-* Marine Agar............................................................13.8g
-
+| Elements      | Amounts       | 
+| ------------- |:-------------:| 
+|MilliQ Water   | 500 mL        | 
+|Marine Agar    | 13,8 g        |
 
 #### Marine Agar 2216
-* Peptone ................................................................ 5.0 g
-* Yeast Extract ...........................................................1.0 g
-* Ferric Citrate ..........................................................0.1 g
-* Sodium Chloride .......................................................19.45 g
-* Magnesium Chloride ..................................................... 8.8 g
-* Sodium Sulfate ........................................................ 3.24 g
-* Calcium Chloride ....................................................... 1.8 g
-* Potassium Chloride .................................................... 0.55 g
-* Sodium Bicarbonate .................................................... 0.16 g
-* Potassium Bromide ..................................................... 0.08 g
-* Strontium Chloride ....................................................34.0 mg
-* Boric Acid.............................................................22.0 mg
-* Sodium Silicate ....................................................... 4.0 mg
-* Sodium Fluoride ....................................................... 2.4 mg
-* Ammonium Nitrate ...................................................... 1.6 mg
-* Disodium Phosphate .................................................... 8.0 mg
-* Agar ...................................................................15.0 g
+| Elements           | Amounts       | 
+| -------------      |:-------------:| 
+|Peptone             | 5 g           | 
+|Yeast Extract       | 1 g           |
+|Ferric Citrate      | 0,1 g         |
+|Sodium Chloride     | 19,45 g       |
+|Magnesium Chloride  | 8,8 g         | 
+|Sodium Sulfate      | 3,24 g        |
+|Calcium Chloride    | 1,8 g         | 
+|Potassium Chloride  | 0,55 g        |
+|Sodium Bicarbonate  | 0,16 g        | 
+|Potassium Bromide   | 0,08 g        |
+|Strontium Chloride  | 34 mg         | 
+|Boric Acid          | 22 mg         |
+|Sodium Silicate     | 4 mg          | 
+|Sodium Fluoride     | 2,4 mg        |
+|Ammonium Nitrate    | 1,6 mg        | 
+|Disodium Phosphate  | 8 mg          |
+|Agar                | 15 g          |
 
 #### Thiosulfate Citrate Bile Salt Agar
+| Elements           | Amounts       | 
+| -------------      |:-------------:| 
+|Sucrose             | 20 mg         | 
+|Dipeptone           | 10 mg         |
+|Sodium Citrate      | 10 mg         |
+|Sodium Thiosulfate  | 10 mg         |
+|Sodium Chloride     | 10 mg         | 
+|Yeast Extract       | 5 mg          |
+|Oxbile (Oxgall)     | 5 mg          | 
+|Potassium Chloride  | 3 mg          |
+|Sodium Cholate      | 1 mg          | 
+|Ferric Citrate      | 0,08 g        |
+|Bromothymol Blue    | 0,44 mg       | 
+|Thymol Blue         | 0,44 mg       |
+|Agar                | 5 mg          |
+
 * Sucrose..................................................................20.0 gm
 * Dipeptone................................................................10.0 gm
 * Sodium Citrate...........................................................10.0 gm
