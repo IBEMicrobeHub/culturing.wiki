@@ -43,51 +43,43 @@ _Take as much coral tissue as possible, add 7.5g of agarose, fill to 400mL with 
 |Sodium Chloride     | 10 mg         | 
 |Yeast Extract       | 5 mg          |
 |Oxbile (Oxgall)     | 5 mg          | 
-|Potassium Chloride  | 3 mg          |
-|Sodium Cholate      | 1 mg          | 
-|Ferric Citrate      | 0,08 g        |
-|Bromothymol Blue    | 0,44 mg       | 
-|Thymol Blue         | 0,44 mg       |
+|Sodium Cholate      | 3 mg          | 
+|Ferric Citrate      | 1 mg          |
+|Bromothymol Blue    | 0,04 mg       | 
+|Thymol Blue         | 0,04 mg       |
 |Agar                | 5 mg          |
 
-* Sucrose..................................................................20.0 gm
-* Dipeptone................................................................10.0 gm
-* Sodium Citrate...........................................................10.0 gm
-* Sodium Thiosulfate.......................................................10.0 gm
-* Sodium Chloride..........................................................10.0 gm
-* Yeast Extract.............................................................5.0 gm
-* Oxbile (Oxgall)...........................................................5.0 gm
-* Sodium Cholate............................................................3.0 gm
-* Ferric Citrate............................................................1.0 gm
-* Bromothymol Blue.........................................................0.04 gm
-* Thymol Blue..............................................................0.04 gm
-* Agar......................................................................5.0 gm
-
 #### Marine Broth 2216
-* Peptone....................................................................5.0 g
-* Yeast Extract..............................................................1.0 g
-* Ferric Citrate.............................................................0.1 g
-* Sodium Chloride..........................................................19.45 g
-* Magnesium Chloride.........................................................5.9 g
-* Magnesium Sulfate.........................................................3.24 g
-* Calcium Chloride...........................................................1.8 g
-* Potassium Chloride........................................................0.55 g
-* Sodium Bicarbonate........................................................0.16 g
-* Potassium Bromide.........................................................0.08 g
-* Strontium Chloride.......................................................0.034 g
-* Boric Acid...............................................................0.022 g
-* Sodium Silicate..........................................................0.004 g
-* Sodium Fluoride.........................................................0.0024 g
-* Ammonium Nitrate........................................................0.0016 g
-* Disodium Phosphate.......................................................0.008 g
+| Elements           | Amounts       | 
+| -------------      |:-------------:| 
+|Peptone             | 5 g           | 
+|Yeast Extract       | 1 g           |
+|Ferric Citrate      | 0,1 g         |
+|Sodium Chloride     | 19,45 g       |
+|Magnesium Chloride  | 5,9 g         | 
+|Magnesium Sulfate   | 3,24 g        |
+|Calcium Chloride    | 1,8 g         | 
+|Potassium Chloride  | 0,55 g        |
+|Sodium Bicarbonate  | 0,16 g        | 
+|Potassium Bromide   | 0,08 g        |
+|Strontium Chloride  | 0,034 g       | 
+|Boric Acid          | 0,022 g       |
+|Sodium Silicate     | 0,004 g       | 
+|Sodium Fluoride     | 0,0024 g      |
+|Ammonium Nitrate    | 0,0016 g      | 
+|Disodium Phosphate  | 0,008 g       |
 
 ### 3M+ Medium. Marine Minimal Médium + (adaptado by JdC from MMM) 1L
+| Elements                                        | Amounts       | 
+| -------------                                   |:-------------:| 
+|0,2% Glucosa (or an alternative carbon source)   | 2 g           | 
+|9,52 mM NH4Cl                                    | 0,51 g *      |
+|1,32 mM K2HPO4                                   | 0,23 g        |
+|40 mM MOPS                                       | 8,3 g         |
 
-* 0.2% Glucosa (or an alternative carbon source)..............................2 g
-* 9.52 mM NH4Cl....................................................................0.51 g (0.952 mM para a medio limitado de N [0.05 g/1000 mL])
-* 1.32 mM K2HPO4....................................................................0.23 g
-* 40 mM MOPS.................................................................... [8.3 g
-* 1000 mL ESS
+1000 mL ESS
+
+> *0,952 mM para a medio limitado de N [0.05 g/1000 mL]
 
 ### ESS (Eleven Salts Solution) 1000mL (adaptado por JdC a partir de NSS [Nine Salts Solution]):
 
@@ -136,60 +128,75 @@ _Take as much coral tissue as possible, add 7.5g of agarose, fill to 400mL with 
 
 ### MEDI MINERAL. Consta de dos solucions stock
 
-	#### SOLUCIÓ A 10X
+**SOLUCIÓ A 10X**
 
-* 	K2HPO4·3H2O....................................................................42,5 g
-* 	NaH2PO4·H2O....................................................................10,0 g
-* 	NH4Cl....................................................................20,0 g
-* 	Aigua bidestil·lada fins 1 litre
+| Elements           | Amounts       | 
+| -------------      |:-------------:| 
+|K2HPO4·3H2O         | 42,5 g        | 
+|NaH2PO4·H2O         | 10 g          |
+|NH4Cl               | 20 g          |
 
-	#### SOLUCIÓ B 10X
+Aigua bidestil·lada fins 1 litre
 
-	* Nitril triacètic àcid sal disòdica....................................................................1,23 g
-* 	MgSO4·7H2O....................................................................2,0 g
-* 	FeSO4·7H2O....................................................................0,12 g
-* 	MnSO4·H2O....................................................................0,03 g
-* 	ZnSO4·7H2O....................................................................0,03 g
-* 	CoCl2·6H2O....................................................................0,01 g
+**SOLUCIÓ B 10X**
 
-* 	Aigua bidestil·lada fins 1 litre
+| Elements                           | Amounts       | 
+| -------------                      |:-------------:| 
+|Nitril triacètic àcid sal disòdica  | 1,23 g        | 
+|MgSO4·7H2O                          | 2 g           |
+|FeSO4·7H2O                          | 0,12 g        |
+|MnSO4·H2O                           | 0,03 g        |
+|ZnSO4·7H2O                          | 0,03 g        | 
+|CoCl2·6H2O                          | 0,01 g        |
 
-	Es barregen 100 mL de cada solució stock (A+B) i es porta fins 1 litre amb aigua bidestil·lada. S'autoclava quan el medi està a 1X.
+Aigua bidestil·lada fins 1 litre
+
+* Es barregen 100 mL de cada solució stock (A+B) i es porta fins 1 litre amb aigua bidestil·lada. S'autoclava quan el medi està a 1X.
 
 ### MEDI MINERAL SÒLID
 
-	Medi mineral líquid més 15 g/L d'agar Technical (agar especial lliure d'impureses)
+* Medi mineral líquid més 15 g/L d'agar Technical (agar especial lliure d'impureses)
 
-MN Medium
+**MN Medium**
 
-Solution I
+1. Solution I
 
-Na2 EDTA		50 mg
-Citric acid		300 mg
-MgSO4 7H2O		3.8 g
-H2O bd		100 mL
+| Elements      | Amounts       | 
+| ------------- |:-------------:| 
+|Na2 EDTA       | 50 mg         | 
+|Citric acid    | 300 g         |
+|MgSO4 7H2O     | 3,8 g         |
+|H2O bd         | 100 mL        |
 
-Solution II
+2. Solution II
 
-NaH2PO4 H20		2 g
-H2O bd		100 mL
+| Elements      | Amounts       | 
+| ------------- |:-------------:| 
+|NaH2PO4 H20    | 2 g           | 
+|H2O bd	        | 100 mL        |
 
-Solution III
+3. Solution III
 
-NaNO3			7.5 g
-H2O bd		100 mL
+| Elements      | Amounts       | 
+| ------------- |:-------------:| 
+|NaNO3          | 7,5 g         | 
+|H2O bd	        | 100 mL        |
 
-Solution IV
+4. Solution IV
 
-Na2CO3		200 mg
-H2O bd		100 mL
+| Elements      | Amounts       | 
+| ------------- |:-------------:| 
+|Na2CO3         | 200 mg        | 
+|H2O bd	        | 100 mL        |
 
-Solution V
+5. Solution V
 
-CaCl2 H2O		1.8 g
-H2O bd		100 mL
+| Elements      | Amounts       | 
+| ------------- |:-------------:| 
+|CaCl2 H2O      | 1,8 g         | 
+|H2O bd	        | 100 mL        |
 
-Solution VI
+6. Solution VI
 
 FeNH4(SO4) 12H2O	300 mg
 (o citrate)
