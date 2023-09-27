@@ -57,23 +57,53 @@ PbCl2 | 0,0000001 | 0,00000002
 AgNO3 | 0,00000001 | 0,000000002
 TiCl3 | 0,00000001 | 0,000000002
 
+![RS medium NNM](https://github.com/IBEMicrobeHub/culturing/assets/145544997/712681ee-7f60-4916-a73c-ecbf3013d533)
+
+**A) Ingredient phase:**
+1. For the ingredients indicated with "Stock solution", prepare stock solutions in H2O at the specified concentration and autoclave to sterilize. Except for the stock solution of **BaCO3**, which should be filter sterilized with a 0.22 µm pore size. 
+> Store stock solutions at room temperature (RT). 
+> 
+> Heavy metal stock solutions should be stored in the dark at RT.
+2. In a 2 liter bottle, combine the indicated amount of each solid ingredient or liquid stock solution. 
+3. Fill to a total volume of 1 liter with purified H2O. 
+
+**B) Sparging apparatus assembly phase:**
+> (Optional): We have found that directly autoclaving the sparging apparatus materials after assembly (step 10 below) can result in small particles from the materials entering the liquid. These particles mimic the appearance of precipitates that might result from autoclaving the liquid, making it difficult to distinguish between particles from the materials (which could be filtered out) versus precipitates (which are to be avoided). To prevent the accumulation of these particles, we autoclave all sparging apparatus materials (and let them dry and cool) before beginning assembly in the next step.
+4. Replace the normal cap of the 2 liter bottle with a GL45 screw cap (which has two pass-through connections for flexible plastic tubes).
+5. Attach a plastic tube to one of the connections on the inside of the cap. The tube should be long enough such that one end reaches inside the liquid in the bottle. This will be the tube through which CO2 and air will flow into the liquid.
+6. Still working on the inflow of CO2/air, attach a short piece of plastic tubing to the corresponding connector on the top of the cap, and insert an 0.1 µm autoclavable filter into the tube.
+7.  Still working on the inflow of CO2/air, attach another small piece of plastic tubing to the open end of the 0.1 µm filter from the previous step. Attach an autoclavable filter with 0.2 µm pore size to this tube.
+8. Still working on the inflow of CO2/air, attach a long piece of plastic tubing to the open end of the 0.2 µm filter from the previous step. This tube will attach to the supply of CO2 or air in the sparging step.
+9. Changing to work on the outflow of excess CO2/air, attach a small piece of plastic tubing to the connection on the top of the cap. Attach an autoclavable filter with 0.2 µm pore size to this tube.
+10. Autoclave the 2 liter bottle, containing 1 liter of liquid, with the attached sparging apparatus. Let sit until cool.
+
+**C) Sparge CO2 and air phase:**
+
+11. Connect the long plastic inflow tube to a source of CO2 and sparge for 4h.
+12. Disconnect the tube from the CO2 source and connect to an air pump. Sparge for 12-24h to remove excess CO2.
+13. Disconnect from the air pump. Working in sterile conditions, replace the sparging apparatus with a sterile non-vented cap. Store at RT.
+> (Optional): Create agar plates with RS medium: for cultures that grow on solid media. Add desired percentage of agar (for example, 1.2%) to Non-Nutrient Medium (NNM) component from the previous step, autoclave again to sterilize and melt the agar, let cool for several minutes, add desired concentration of Nutrient Medium (NM) component (see corresponding recipe on MediaDive), mix and pour into plates.
+
+> Acknowledgements: We would like to thank Ben Temperton (University of Exteter) for fundamental advice and ideas in the creation of RS medium.
+
+
 ## 2) NUTRIENT MEDIUM (NM)
 **INGREDIENTS:**
-| Si and Fe+EDTA| mmol/Kg       | g/L   |
-| ------------- |:-------------:| -----:|
-Na2SiO3*5H2O | 0,106 | 0,02
-FeCl3*6H2O | 0,0117 | 0,003
-Na2EDTA*2H2O | 0,0117 | 0,004
+| Si and Fe+EDTA| mmol/Kg       | g/L   |SINGLE STOCKS  |INTERMEDIATE STOCKS (50mL)|
+| ------------- |:-------------:| -----:| -------------       |:-------------:    |
+Na2SiO3*5H2O | 0,106 | 0,02|   | 2,27 
+FeCl3*6H2O | 0,0117 | 0,003 | | 2,27 
+Na2EDTA*2H2O | 0,0117 | 0,004 |  | 2,27 
 
-| NO3-PO4| mmol/Kg       | g/L   |
-| ------------- |:-------------:| -----:|
-NaNO3 | 0,88 | 0,08
-NaH2PO4*H2O | 0,36 | 0,05
-K2HPO4 | 0,57 | 0,1
-NH4Cl | 0,05 | 0,003
+| NO3-PO4| mmol/Kg       | g/L   |SINGLE STOCKS |INTERMEDIATE STOCKS|
+| ------------- |:-------------:| -----:|-------------           |:-------------:    |
+NaNO3 | 0,88 | 0,08 | 
+NaH2PO4*H2O | 0,36 |  
+K2HPO4 | 0,57 | 0,1 |
+NH4Cl | 0,05 | 0,003 |
 
-| Vitamins| mmol/Kg       | g/L   |
-| ------------- |:-------------:| -----:|
+| Vitamins| mmol/Kg       | g/L   |SINGLE STOCKS |INTERMEDIATE STOCKS|
+| ------------- |:-------------:| -----:|-------------            |:-------------:    |
 Thiamine HCl (B1) | 0,01 | 0,002
 Biotin (B8) | 0,000004 | 0,000001
 Cyanocobalamin (B12) | 0,000001 | 0,000001
@@ -85,8 +115,8 @@ D-pantothenate acid hemicalcium salt (B5) | 0,0004 | 0,0002
 Myo-Inositol (B7) | 0,01 | 0,001
 4-Aminobenzoic acid | 0,0001 | 0,000008
 
-| Amino acids with L-glutamine| mmol/Kg       | g/L   |
-| ------------- |:-------------:| -----:|
+| Amino acids with L-glutamine| mmol/Kg       | g/L   |SINGLE STOCKS |INTERMEDIATE STOCKS|
+| ------------- |:-------------:| -----:|-------------            |:-------------:    |
 L-Alanine | 0,39 | 0,03
 Arginine | 0,16 | 0,03
 Cysteine HCl | 0,22 | 0,03
@@ -108,8 +138,8 @@ Glutamate | 0,24 | 0,04
 Serine | 0,33 | 0,03
 *L-Glutamine* | 0,24 | 0,03
 
-| High Nutrient | mmol/Kg       | g/L   |
-| ------------- |:-------------:| -----:|
+| High Nutrient | mmol/Kg       | g/L   |SINGLE STOCKS|INTERMEDIATE STOCKS|
+| ------------- |:-------------:| -----:|------------ |:-------------:    |
 Glycerol | 0,50 | 0,05
 Sodium pyruvate | 0,90 | 0,10
 D-glucose | 0,55 | 0,10
@@ -131,8 +161,17 @@ Pectin | 0,52 | 0,10
 Guanosine | 0,006 | 0,002
 Uracil | 0,07 | 0,008
 
+![RS medium NM](https://github.com/IBEMicrobeHub/culturing/assets/145544997/5c0e0f94-30f9-40d6-a7f6-b55aca9e02af)
+
+**A) Prepare the single stocks:**
 
 
+**B) Prepare the Intermediate stocks:**
+
+
+**C) Prepare the final solution NM:**
+
+ 
 
 
 
