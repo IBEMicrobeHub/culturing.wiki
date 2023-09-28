@@ -157,7 +157,7 @@ Aigua bidestil·lada fins 1 litre
 
 * Medi mineral líquid més 15 g/L d'agar Technical (agar especial lliure d'impureses)
 
-**MN Medium**
+### MN Medium
 
 1. Solution I
 
@@ -198,39 +198,48 @@ Aigua bidestil·lada fins 1 litre
 
 6. Solution VI
 
-FeNH4(SO4) 12H2O	300 mg
-(o citrate)
-H2O bd		100 mL
-H2SO4			Some drops
+| Elements                    | Amounts       | 
+| -------------               |:-------------:| 
+|FeNH4(SO4) 12H2O (o citrate) |	300 mg        | 
+|H2O bd	                      | 100 mL        |
+|H2SO4                        | Some drops    |
 
-Micronutrients
+7. Micronutrients
 
-H3BO3			286 mg
-MnCl2 4H20		181 mg
-ZnSO4 7H2O		22 mg
-CuSO4 5H2O		8 mg
-Na2MoO4 2H2O	39 mg
-CoCl2			5 mg
-NiCl2			1 mg
-H2O bd		100 mL
+| Elements      | Amounts       | 
+| ------------- |:-------------:| 
+|H3BO3          | 286 mg        | 
+|MnCl2 4H20	| 181 mg        |
+|ZnSO4 7H2O     | 22 mg         | 
+|CuSO4 5H2O	| 8 mg          |
+|Na2MoO4 2H2O   | 39 mg         | 
+|CoCl2	        | 5 mg          |
+|NiCl2          | 1 mg          | 
+|H2O bd	        | 100 mL        |
 
-Cicloheximide solution
+8. Cicloheximide solution
 
-Cicloheximide		50 mg
-Methanol 75%	1 mL
+| Elements      | Amounts       | 
+| ------------- |:-------------:| 
+|Cicloheximide  | 50 mg         | 
+|Methanol 75%	| 1 mL          |
 
-### MN MEDIUM*
 
-Solution I			1 mL
-Solution II			1 mL
-Solution III			10 mL
-Solution IV			10 mL
-Solution V			1 mL
-Solution VI			1 mL
-Micronutrients		1 mL
-Bidistilled water		225 mL
-Sea water			750 mL
-Cicloheximide solution	1mL
+**MN MEDIUM***
+
+| Solutions                     | Amounts       | 
+| -------------                 |:-------------:| 
+|1. Solution I	                | 1 mL          |  
+|2. Solution II	                | 1 mL          |
+|3. Solution III                | 10 mL         |
+|4. Solution IV	                | 10 mL         |
+|5. Solution V	                | 1 mL          |
+|6. Solution VI	                | 1 mL          |
+|7. Micronutrients              | 1 mL          |
+|Bidistilled water              | 225 mL        |
+|Sea water	                | 750 mL        |
+|8. Cicloheximide solution	| 1mL           |
+
 
 *Add 15 grams of Agar for solid medium.
 
@@ -241,26 +250,30 @@ Ref. Ripka et al. 1979
  
 ### Sea Water Yeast Peptone Agar (1L)
 
-Yeast extract 3 g
-Peptone 5 g
-Agar 15 g
-Filtered Sea water 750 mL
-Distilled water 250 mL
+| Elements          | Amounts       | 
+| -------------     |:-------------:| 
+|Yeast extract      | 3 g           | 
+|Peptone	    | 5 g           |
+|Agar               | 15 g          | 
+|Filtered Sea water | 750 mL        |
+|Distilled water    | 250 mL        | 
 
 Adjust pH to 7,4
 
 ### Marine Agar (1L)
 
-Yeast extract 1 g
-Triptone 5 g
-Agar 15 g
-Tap water 1000 mL
+| Elements          | Amounts       | 
+| -------------     |:-------------:| 
+|Yeast extract      | 1 g           | 
+|Triptone	    | 5 g           |
+|Agar               | 15 g          | 
+|Tap water          | 1000 mL       |
 
 ### Marine Broth
 
-Suspend 37.4 g of Marine Broth (Ref. Marine Broth 2216, BD-Difco) powder in 1 L of distilled water.
-Heat with frequent agitation and boil for 1 minute.
-Allow to cool and filter through 0.22µm membrane filter.
-Autoclave for 15 minutes at 121ºC.
-Store at 4ºC.
+1. Suspend 37.4 g of Marine Broth (Ref. Marine Broth 2216, BD-Difco) powder in 1 L of distilled water.
+2. Heat with frequent agitation and boil for 1 minute.
+3. Allow to cool and filter through 0.22µm membrane filter.
+4. Autoclave for 15 minutes at 121ºC.
+5. Store at 4ºC.
 
