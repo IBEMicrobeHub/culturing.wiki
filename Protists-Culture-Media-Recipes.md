@@ -1,27 +1,28 @@
-Growth Media for Choanoflagellates
+Growth Media for *Choanoflagellates*:
 
+# For Salpingoeca minuta:
 
-Reagents 
+*Ingredients:*
+ 
+* 950 mL autoclaved & membrane filtered (pore size 0.2 µm) natural seawater.
+> Natural seawater can be replaced with high quality synthetic seawater made with Milli-Q water.
+* 50 mL autoclaved distilled water.
+* Organic enrichment (proteose peptone/yeast extract mixture) for Seawater medium.
 
-1.  For Salpingoeca minuta
+*Method:*
+1. Add the natural seawater (950 mL) and the distilled water (50mL) together when they are cool.
 
-Seawater 
+2. Prepare the yeast extract mixture:
+| Elements        | Amounts |
+|-----------------|---------|
+|Proteose peptone | 0,4 g   |
+|Yeast extract	  | 0,08 g  |
+|Distilled water  | 100 mL  |
 
-950 mL autoclaved, membrane filtered (pore size 0.2 µm) natural seawater (can be replaced with high quality synthetic seawater made with Milli-Q water)  
-50 mL autoclaved distilled water
-Add the two components together when cool
+3. Dispense the organic aliquots into 2 mL Bijou bottles, autoclave and store them in a cool place.
+> For standard growth medium add 40 µL of peptone/yeast extract to 10 mL of seawater.
 
-
-Organic Enrichment (proteose peptone/yeast extract mixture) for Seawater medium 
-
-Proteose peptone  		0.4 g
-Yeast extract			0.08 g
-Distilled water			100 mL
-Dispense aliquots into 2 mL Bijou bottles, autoclave and store in a cool place
-For standard growth medium add 40 µL of peptone/yeast extract to 10 mL of seawater
-
-Continued -
-2.  For Salpingoeca napiformis 
+# For Salpingoeca napiformis: 
 
 Equal portions of sterile deionised water and Cerela Grass medium:
 
@@ -40,8 +41,14 @@ Frank
 
 ATCC 1525/2
  
--       Ministeria vibrans
- 
+# Ministeria vibrans
+
+1. Solution 1: 2X Artificial seawater
+
+2. Solution 2: 
+
+3. Allow to cool Solution 2 and aseptically combine Solution 1 and Solution 2.
+Store at 4ºC.  
  
 §  Solution 1:  2X Artificial seawater. Suspend 36 gr of sea salt (Instant ocean, Aquarium Systems) in 500 mL of mQ water and filter through 0.22µm sterile membrane filter. No need to autoclave but filter under the hood and UV turned on.
 §  Solution 2:  warm 500 mL of distilled water, when it’s almost boiling add 1,25 g of Ward’s cereal grass powder and boil for 5 minutes.
