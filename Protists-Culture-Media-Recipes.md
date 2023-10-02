@@ -1,6 +1,6 @@
-Growth Media for *Choanoflagellates*:
+Growth Media for **Choanoflagellates**:
 
-# For Salpingoeca minuta:
+## For Salpingoeca minuta:
 
 **Ingredients:**
  
@@ -23,7 +23,7 @@ Growth Media for *Choanoflagellates*:
 3. Dispense the organic aliquots into 2 mL Bijou bottles, autoclave and store them in a cool place.
 > For standard growth medium add 40 µL of peptone/yeast extract to 10 mL of seawater.
 
-# For Salpingoeca napiformis: 
+## For Salpingoeca napiformis: 
 
 **Ingredients:**
 * Ward’s cereal grass powder (cat. no. 944 V 8602, Ward’s Natural Science).
@@ -53,7 +53,7 @@ Frank
 
 ATCC 1525/2
  
-# Ministeria vibrans:
+## Ministeria vibrans:
 
 **Ingredients:**
 * Sea salt (Instant ocean, Aquarium Systems).
@@ -83,7 +83,7 @@ ATCC 1525/2
 4. Store at 4ºC.  
 
 ---
-**ATCC medium: 1525 Seawater 802 medium**
+### **ATCC medium: 1525 Seawater 802 medium**
 
 1. Solution 1:
 * 2X Artificial seawater.................500 ml Filter-sterilize.
@@ -94,7 +94,7 @@ ATCC 1525/2
 * When it's cool, aseptically combine Solutions 1 and 2.
 
 ---
-**ATCC Medium 802 Solution 1 Rye grass cerophyll:**
+### **ATCC Medium 802 Solution 1 Rye grass cerophyll:**
 
 | Elements        | Amounts |
 | ----------------|---------|
@@ -120,7 +120,7 @@ Sigma Chemical Company, P.O. Box 14508, St. Louis, MO 63178, sells Cereal Leaf P
 7. Store at 4ºC.
 
 ---
-**ATCC medium: 802 Sonneborn's Paramecium medium**
+### **ATCC medium: 802 Sonneborn's Paramecium medium**
 
 1. Prepare solution 1: Rye grass Cerophyll:
 
@@ -150,7 +150,7 @@ Sigma Chemical Company, P.O. Box 14508, St. Louis, MO 63178, sells Cereal Leaf P
 * Slant. Bacterium, grown on solution 2, is added to solution 1 and incubated at 30C for 24 hours prior to inoculation with Paramecium.
 
 ---
-**PP (Proteose Peptone Medium):**
+### **PP (Proteose Peptone Medium):**
 
 Freshwater algae
 Medium                                                                                per litre
