@@ -55,6 +55,8 @@ ATCC 1525/2
  
 ## Ministeria vibrans:
 
+ATCC medium 1525 - Modified --> (ATCC/2)
+
 **Ingredients:**
 * Sea salt (Instant ocean, Aquarium Systems).
 * mQ water.
