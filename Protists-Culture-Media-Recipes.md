@@ -64,7 +64,7 @@ ATCC 1525/2
 
 **Method:**
 
-1. Prepare solution 1: 2X Artificial seawater:
+1. Prepare solution 1: 2X [Artificial seawater](https://github.com/IBEMicrobeHub/culturing/wiki/Artificial-Seawater-Prep#artificial-seawater):
 
 * Suspend 36 g of sea salt (Instant ocean, Aquarium Systems) in 500 mL of mQ water.
 * Filter through 0.22µm sterile membrane filter.
