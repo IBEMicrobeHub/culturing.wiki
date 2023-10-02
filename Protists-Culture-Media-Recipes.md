@@ -2,19 +2,20 @@ Growth Media for *Choanoflagellates*:
 
 # For Salpingoeca minuta:
 
-*Ingredients:*
+**Ingredients:**
  
 * 950 mL autoclaved & membrane filtered (pore size 0.2 µm) natural seawater.
 > Natural seawater can be replaced with high quality synthetic seawater made with Milli-Q water.
 * 50 mL autoclaved distilled water.
 * Organic enrichment (proteose peptone/yeast extract mixture) for Seawater medium.
 
-*Method:*
+**Method:**
 1. Add the natural seawater (950 mL) and the distilled water (50mL) together when they are cool.
 
 2. Prepare the yeast extract mixture:
+
 | Elements        | Amounts |
-|-----------------|---------|
+| ----------------|---------|
 |Proteose peptone | 0,4 g   |
 |Yeast extract	  | 0,08 g  |
 |Distilled water  | 100 mL  |
@@ -24,15 +25,26 @@ Growth Media for *Choanoflagellates*:
 
 # For Salpingoeca napiformis: 
 
-Equal portions of sterile deionised water and Cerela Grass medium:
+**Ingredients:**
+* Ward’s cereal grass powder (cat. no. 944 V 8602, Ward’s Natural Science).
+* Distilled water.
+* Sterile deionised water.
+* Filters 0.22 µm.
 
-Cereal Grass Medium
+**Method:**
+1. Prepare the Cerela Grass medium:
 
-Add Ward’s cereal grass powder (cat. no. 944 V 8602, Ward’s Natural Science) to distilled water (2.5 mg/ mL).
-Boil for 15 minutes
-Allow to cool and filter through Whatman No.1 paper filter followed by 0.22 µm membrane filter.  Perform under sterile conditions to facilitate downstream DNA and RNA isolation protocols.  Should produce clear straw-coloured liquid.
+* Add 2.5 mg/ mL Ward’s cereal grass powder to distilled water.
 
-Dear Inaki,
+* Boil for 15 minutes.
+
+* Allow to cool and filter through Whatman No.1 paper filter followed by 0.22 µm membrane filter.
+> Perform under sterile conditions to facilitate downstream DNA and RNA isolation protocols.  
+> Should produce clear straw-coloured liquid.
+
+2. Add equal portions of sterile deionised water and Cerela Grass medium.
+
+> Dear Inaki,
 you can use SP Media to cultivate them but I found filtered and autoclaved seawater to be better. Just shake the culture gently, then poor about 2-5ml to the new flask (under the sterile bench). I add one autoclaved grain of wheat or quinoa as carbon source for the bacteria and store them in darkness at 8°C.
 I did place the recipe on the choanowiki page under protocols...
 If you should have any other question please let me know.
@@ -41,51 +53,103 @@ Frank
 
 ATCC 1525/2
  
-# Ministeria vibrans
+# Ministeria vibrans:
 
-1. Solution 1: 2X Artificial seawater
+**Ingredients:**
+* Sea salt (Instant ocean, Aquarium Systems).
+* mQ water.
+* Distilled water.
+* Filter 0,22µm.
+* Ward’s cereal grass powder.
 
-2. Solution 2: 
+**Method:**
+
+1. Prepare solution 1: 2X Artificial seawater:
+
+* Suspend 36 g of sea salt (Instant ocean, Aquarium Systems) in 500 mL of mQ water.
+* Filter through 0.22µm sterile membrane filter.
+> No need to autoclave but filter under the hood and UV turned on.
+
+2. Prepare solution 2: 
+
+* Warm 500 mL of distilled water.
+* When it’s almost boiling add 1,25 g of Ward’s cereal grass powder.
+* Boil for 5 minutes.
+* Allow to cool and filter through Filter Papers followed by 0.22µm membrane filter.
+* Autoclave for 15 minutes at 121 ºC.
 
 3. Allow to cool Solution 2 and aseptically combine Solution 1 and Solution 2.
-Store at 4ºC.  
- 
-§  Solution 1:  2X Artificial seawater. Suspend 36 gr of sea salt (Instant ocean, Aquarium Systems) in 500 mL of mQ water and filter through 0.22µm sterile membrane filter. No need to autoclave but filter under the hood and UV turned on.
-§  Solution 2:  warm 500 mL of distilled water, when it’s almost boiling add 1,25 g of Ward’s cereal grass powder and boil for 5 minutes.
-Allow to cool and filter through Filter Papers followed by 0.22µm membrane filter.
-Autoclave for 15 minutes at 121 ºC.
-§  Allow to cool Solution 2 and aseptically combine Solution 1 and Solution 2.
-Store at 4ºC.
 
+4. Store at 4ºC.  
 
-ATCC medium: 1525 Seawater 802 medium
-Solution 1:
-2X Artificial seawater.................500.0 ml Filter-sterilize.
-Solution 2:
-2X Modified ATCC Medium 802 Solution 1 (see below), excluding the Na2HPO4 ............................500.0 ml
-Autoclave at 121C for 15 minutes. When cool, aseptically combine Solutions 1 and 2.
-ATCC Medium 802 Solution 1 Rye grass cerophyll:
-Cerophyll*...............................2.5 g
-Distilled water..........................1.0 L
-Add cerophyll to distilled water and boil for 5 minutes. Add 100 ml distilled water to compensate for evaporation. Filter through Whatman #1 filter paper and add 0.5 g Na2HPO4. Autoclave for 15 minutes at 121C.
-*Can be obtained from Ward's Natural Science Establishment, Inc., P.O. Box 92912, Rochester, NY 14692. Dairy Goat Nutrition P.O. Box 22363, Kansas City, MO 64113 distributes Grass Media Culture which is equivalent. Sigma Chemical Company, P.O. Box 14508, St. Louis, MO 63178, sells Cereal Leaf Product no. C-7141 which is similar to Cerophyll.
+---
+> **ATCC medium: 1525 Seawater 802 medium**
 
-ATCC medium: 802 Sonneborn's Paramecium medium
-Solution 1 Rye grass Cerophyll:
-Cerophyll*...................2.5 g
-Distilled water..............1.0 L
-Add cerophyll to distilled water and boil for 5 minutes. Add 100 ml distilled water to compensate for evaporation. Filter through Whatman #1 filter paper and add 0.5 g Na2HPO4. Autoclave for 15 minutes at 121C.
-Solution 2 Agar for Klebsiella pneumoniae:
-Agar........................20.0 g
-Yeast extract................4.0 g
-Glucose......................0.16 g
-Distilled water............800.0 ml
-Dispense in 5 ml amounts. Autoclave for 25 minutes at 121C. Slant. Bacterium, grown on solution 2, is added to solution 1 and incubated at 30C for 24 hours prior to inoculation with Paramecium.
-*Can be obtained from Ward's Natural Science Establishment, Inc., P.O. Box 92912, Rochester, NY 14692. Dairy Goat Nutrition P.O. Box 22363, Kansas City, MO 64113 distributes Grass Media Culture which is equivalent.
+1. Solution 1:
+* 2X Artificial seawater.................500 ml Filter-sterilize.
+
+2. Solution 2:
+* 2X Modified **ATCC Medium 802 Solution 1** (see below), excluding the Na2HPO4.............500 ml.
+* Autoclave at 121C for 15 minutes. 
+* When it's cool, aseptically combine Solutions 1 and 2.
+
+---
+> **ATCC Medium 802 Solution 1 Rye grass cerophyll:**
+
+| Elements        | Amounts |
+| ----------------|---------|
+|Cerophyll        | 2,5 g   |
+|Distilled water  | 1 L     |
+
+> Cerophyll can be obtained from Ward's Natural Science Establishment, Inc., P.O. Box 92912, Rochester, NY 14692. 
+Dairy Goat Nutrition P.O. Box 22363, Kansas City, MO 64113 distributes Grass Media Culture which is equivalent. 
 Sigma Chemical Company, P.O. Box 14508, St. Louis, MO 63178, sells Cereal Leaf Product no. C-7141 which is similar to Cerophyll.
 
+1. Add 2,5 g of cerophyll to 1 L of distilled water. 
 
-PP (Proteose Peptone Medium)
+2. Boil for 5 minutes. 
+
+3. Add 100 ml distilled water to compensate for evaporation. 
+
+4. Filter through Whatman #1 filter paper 
+
+5. Add 0.5 g Na2HPO4. 
+
+6. Autoclave for 15 minutes at 121C.
+
+---
+> **ATCC medium: 802 Sonneborn's Paramecium medium**
+
+1. Prepare solution 1: Rye grass Cerophyll:
+
+| Elements        | Amounts |
+| ----------------|---------|
+|Cerophyll        | 2,5 g   |
+|Distilled water  | 1 L     |
+
+* Add 2,5 g of cerophyll to 1L of distilled water.
+* Boil for 5 minutes. 
+* Add 100 ml distilled water to compensate for evaporation. 
+* Filter through Whatman #1 filter paper.
+* Add 0.5 g Na2HPO4. 
+* Autoclave for 15 minutes at 121C.
+
+2. Prepare solution 2: Agar for Klebsiella pneumoniae:
+
+| Elements        | Amounts |
+| ----------------|---------|
+|Agar             | 20 g    |
+|Yeast extract    | 4 g     |
+|Glucose          | 0,16 g  |
+|Distilled water  | 800 mL  |
+
+* Dispense in 5 ml amounts. 
+* Autoclave for 25 minutes at 121C. 
+* Slant. Bacterium, grown on solution 2, is added to solution 1 and incubated at 30C for 24 hours prior to inoculation with Paramecium.
+
+---
+> **PP (Proteose Peptone Medium):**
+
 Freshwater algae
 Medium                                                                                per litre
 Proteose peptone (Oxoid L85) *                                                   1.0 g
