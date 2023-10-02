@@ -1,3 +1,16 @@
+# ARTIFICIAL SEAWATER
+**Ingredients:**
+* Sea salt (Instant ocean, Aquarium Systems).
+* mQ water.
+* Filter 0,22µm.
+
+**Method:**
+1. Suspend 36 g of sea salt in 500 mL of mQ water.
+2. Filter through 0.22µm sterile membrane filter.
+
+> No need to autoclave but filter under the hood and UV turned on.
+
+---
 Adapted from Wilt & Benson 2004
 
 ## Prepping Calcium-free ASW
