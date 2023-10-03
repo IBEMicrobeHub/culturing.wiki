@@ -64,4 +64,4 @@ To enriched seawater medium is based upon f/2 medium (Guillard & Ryther 1962) bu
 > Final pH should be 8 to 8,2.
 
 
-> There're the [BEAP lab tables](https://docs.google.com/spreadsheets/d/1iwSG4wQf3CPRWS8tWROsLW3JE0MWuG7fvhGyOlL7TwQ/edit#gid=0). They differs a bit. 
+> There're the [BEAP lab tables](https://docs.google.com/spreadsheets/d/1iwSG4wQf3CPRWS8tWROsLW3JE0MWuG7fvhGyOlL7TwQ/edit#gid=0). They differ a bit. 
