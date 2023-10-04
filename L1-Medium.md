@@ -1,3 +1,5 @@
+# L1 Medium
+
 To enriched seawater medium is based upon f/2 medium (Guillard & Ryther 1962) but as additional trace metals. It is a general marine medium for growing coastal algae.
 
 **INGREDIENTS**
@@ -65,3 +67,13 @@ To enriched seawater medium is based upon f/2 medium (Guillard & Ryther 1962) bu
 
 
 > There're the [BEAP lab tables](https://docs.google.com/spreadsheets/d/1iwSG4wQf3CPRWS8tWROsLW3JE0MWuG7fvhGyOlL7TwQ/edit#gid=0). They differ a bit. 
+
+### Culture List:
+* *Aureococcus anophagefferens*: 18ºC.
+* *Bigelowiella natans*: 23ºC.
+* *Emiliania huxleyi*: 19ºC.
+* *Guillardia theta*: 23ºC.
+* *Nutomonas longa* (formerly *Planomonas carolina*): 23ºC.
+* *Symbiodinium kawagutii*: 23ºC.
+* *Thecamonas trahens*: 23ºC.
+* *Thalassiosira pseudonana*: 18ºC.
