@@ -1,5 +1,6 @@
 **Materials:**
 * Plates.
+* pH strip.
 
 |YPPD Medium (table 1)                                          | Quantity|
 |---------------------------------------------------------------|---------|
