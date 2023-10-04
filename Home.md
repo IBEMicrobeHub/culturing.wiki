@@ -15,7 +15,7 @@
 
 
 # Culture List
-* [*Abeoforma whisleri*](https://github.com/IBEMicrobeHub/culturing/wiki/Bacteria-Culture-Media-Recipes#marine-broth)
+* [*Abeoforma whisleri*](https://github.com/IBEMicrobeHub/culturing/wiki/Marine-Broth-%E2%80%90-Marine-Agar)
 
 ***
 
