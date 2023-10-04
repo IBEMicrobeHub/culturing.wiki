@@ -1,9 +1,16 @@
 # Culture Media
-* [Artificial Seawater Prep](https://github.com/IBEMicrobeHub/culturing/wiki/Artificial-Seawater-Prep)
-* [Bacteria Culture Media Recipes](https://github.com/IBEMicrobeHub/culturing/wiki/Bacteria-Culture-Media-Recipes)
+## Protists Media
 * [L1 Medium](https://github.com/IBEMicrobeHub/culturing/wiki/L1-Medium)
 * [Protists Culture Media Recipes](https://github.com/IBEMicrobeHub/culturing/wiki/Protists-Culture-Media-Recipes)
 * [RS Medium](https://github.com/IBEMicrobeHub/culturing/wiki/RS-Medium)
+
+## Bacteria Media
+* [Bacteria Culture Media Recipes](https://github.com/IBEMicrobeHub/culturing/wiki/Bacteria-Culture-Media-Recipes)
+
+## Others
+* [Artificial Seawater Prep](https://github.com/IBEMicrobeHub/culturing/wiki/Artificial-Seawater-Prep)
+
+
 ***
 
 
