@@ -29,3 +29,12 @@
 > Can be left to overnight.
 6. Invert the plates and dry for 10 minutes in the heater.
 7. Put them all inside a plastic wrapper and store at 4ºC.
+
+***
+
+### Culture list:
+* *Abeoforma whisleri*: 17ºC. 
+* *Corallochytrium limacisporum*: 23ºC.
+* *Creolimax fragantissima*: 12ºC.
+* *Pigoraptor chileana*: 17ºC.
+* *Sphaeroforma arctica*: 12ºC
