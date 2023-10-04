@@ -73,7 +73,5 @@ To enriched seawater medium is based upon f/2 medium (Guillard & Ryther 1962) bu
 * *Bigelowiella natans*: 23ºC.
 * *Emiliania huxleyi*: 19ºC.
 * *Guillardia theta*: 23ºC.
-* *Nutomonas longa* (formerly *Planomonas carolina*): 23ºC.
 * *Symbiodinium kawagutii*: 23ºC.
-* *Thecamonas trahens*: 23ºC.
 * *Thalassiosira pseudonana*: 18ºC.
