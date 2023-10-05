@@ -13,3 +13,6 @@
 * Let it cool and store at 4ºC.
 
 3. For culture transfer, add 1 mL of the flour and water mixture to 10 mL of autoclaved mineral water.
+
+### Culture list
+* *Nuclearia thermophila*: 17ºC.
