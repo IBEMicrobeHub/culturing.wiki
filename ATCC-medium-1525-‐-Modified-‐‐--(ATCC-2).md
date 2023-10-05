@@ -1,5 +1,3 @@
-### ATCC medium 1525 - Modified --> (ATCC/2)
-
 **Materials:**
 * Sea salt (Instant ocean, Aquarium Systems).
 * mQ water.
