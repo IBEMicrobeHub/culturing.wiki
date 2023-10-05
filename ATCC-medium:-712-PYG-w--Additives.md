@@ -1,13 +1,13 @@
 **Materials:**
 
-| Basal medium (1)                  | Quantity  |
+| Basal medium (table 1)            | Quantity  |
 |-----------------------------------|-----------|
 |Proteose Peptone (Ref. 211684, BD) | 20 g      |
 |Yeast Extract (Ref. 212750, BD)    | 1 g       |
 |Agar (Ref. 214010, BD)             | 20 g      |
 |Distilled water                    | 900 mL    |
 
-| Solution stocks (2)            | Quantity  |
+| Solution stocks (table 2)      | Quantity  |
 |--------------------------------|-----------|
 |CaCl2 (0.05M)                   | 8 mL      |
 |MgSO4 x 7H2O (0.4 M)            | 10 mL     |
