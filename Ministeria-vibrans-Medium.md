@@ -24,3 +24,7 @@
 3. Allow to cool Solution 2, and aseptically combine Solution 1 and Solution 2.
 
 4. Store at 4ºC. 
+
+### Culture list:
+* *Ministeria vibrans*:
+* *Salpingoeca rosetta*: 12ºC
