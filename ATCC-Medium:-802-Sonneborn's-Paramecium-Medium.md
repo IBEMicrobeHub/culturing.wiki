@@ -21,8 +21,9 @@
 * Add 2,5 g of cerophyll to 1L of distilled water.
 * Boil for 5 minutes. 
 * Add 100 mL distilled water to compensate for evaporation. 
-* Filter through Whatman #1 filter paper.
+* Filter through filter paper (Whatman #1).
 * Add 0,5 g Na2HPO4. 
+* Adjust the pH to ~ 7,0.
 * Autoclave for 15 minutes at 121ºC.
 
 2. Prepare solution 2: Agar for *Klebsiella pneumoniae* (table).
@@ -30,5 +31,5 @@
 * Autoclave for 25 minutes at 121ºC. 
 * Slant. 
 
-3. Bacterium, grown on solution 2, is added to solution 1 and incubated at 30C for 24 hours prior to inoculation with Paramecium.
+3. Bacterium, grown on solution 2, is added to solution 1 and incubated at 30ºC for 24 hours prior to inoculation with Paramecium.
 
