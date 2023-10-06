@@ -17,6 +17,8 @@
 
 5. Add 0,5 g Na2HPO4. 
 
-6. Autoclave for 15 minutes at 121ºC.
+6. Adjust the pH to 7,0.
 
-7. Store at 4ºC.
+7. Autoclave for 15 minutes at 121ºC.
+
+8. Store at 4ºC.
