@@ -18,3 +18,6 @@
 4. Store at 4ºC.
 > Optional: 7,5 g of agar 1.5 %.
 
+### Culture list
+* *Spizellomyces punctatus*: 17ºC.
+
