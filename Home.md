@@ -9,6 +9,7 @@
 * [Brain Heart Infusion](https://github.com/IBEMicrobeHub/culturing/wiki/Brain-Heart-Infusion)
 * [Chromosphaera perkinsii medium](https://github.com/IBEMicrobeHub/culturing/wiki/Chromosphaera-perkinsii-medium)
 * [HL5-C Medium](https://github.com/IBEMicrobeHub/culturing/wiki/HL5%E2%80%90C-Medium)
+* [Hypersaline Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Hypersaline-Medium)
 * [L1 Medium](https://github.com/IBEMicrobeHub/culturing/wiki/L1-Medium)
 * [Marine Broth - Marine Agar](https://github.com/IBEMicrobeHub/culturing/wiki/Marine-Broth-%E2%80%90-Marine-Agar)
 * [Mineral Water Flour Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Mineral-Water-Flour-Medium)
