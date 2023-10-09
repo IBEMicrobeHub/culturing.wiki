@@ -140,51 +140,78 @@ And it includes two parts:
 > There are 2 stocks (50X & 100X) in the fridge with all the amino acids, less *L-Glutamine*. Add 2,25 mL of the 50X stock, and then, 2,27 mL of 100X stock. At the end, add 2,27 mL of *L-glutamine*. 
 
 
-| High Nutrient        | mmol/Kg| g/L   |SINGLE STOCKS|INTERMEDIATE STOCKS|
-| -------------------- |:------:| -----:|------------ |:-------------:    |
-|Glycerol              | 0,50   | 0,05
-|Sodium pyruvate       | 0,90   | 0,10
-|D-glucose             | 0,55   | 0,10
-|N-acetylD-glucosamine | 0,36   | 0,08
-|D-Ribose              | 0,67   | 0,10
-|Sodium succinate      | 0,84   | 0,14
-|y-aminobutyric acid   | 0,75   | 0,08
-|Sodium acetate        | 0,75   | 0,06
-|Decanoic acid         | 0,002  | 0,0003
-|L-Arabinose           | 0,44   | 0,07
-|L-Rhamnose            | 0,55   | 0,09
-|Fucose                | 1,10   | 0,18
-|L-Mannose             | 1,10   | 0,20
-|Galactose             | 0,55   | 0,10
-|Xylan (D-xylose)      | 0,002  | 0,40
-|Sodium alginate       | 0,022  | 0,0047
-|Methyl-cellulose      | 0,08   | 0,05
-|Pectin                | 0,52   | 0,10
-|**Guanosine**         | 0,006  | 0,002
-|Uracil                | 0,07   | 0,008
-
+| High Nutrient        | mmol/Kg| g/L   |SINGLE STOCKS [g (x400) in 50 mL NNM]|INTERMEDIATE STOCKS|
+| -------------------- |:------:| -----:|------------------------------------ |:-------------:    |
+|Glycerol              | 0,50   | 0,05  | 1,26 g/mL Sigma                     | 45 µL
+|Sodium pyruvate       | 0,90   | 0,10  | 1,98 g                              | 2,3 mL            |
+|D-glucose             | 0,55   | 0,10  | 1,98 g                              | 2,3 mL            |
+|N-acetylD-glucosamine | 0,36   | 0,08  | 1,59 g                              | 2,3 mL            |
+|D-Ribose              | 0,67   | 0,10  | 2 g                                 | 2,3 mL            |              
+|Sodium succinate      | 0,84   | 0,14  | 2,72  g                             | 2,3 mL            |
+|y-aminobutyric acid   | 0,75   | 0,08  | 1,55 g                              | 2,3 mL            |           
+|Sodium acetate        | 0,75   | 0,06  | 1,23 g                              | 2,3 mL            |          
+|Decanoic acid         | 0,002  | 0,0003| 0,007 g                             | 2,3 mL            |          
+|L-Arabinose           | 0,44   | 0,07  | 1,32 g                              | 2,3 mL            |           
+|L-Rhamnose            | 0,55   | 0,09  | 1,81 g                              | 2,3 mL            |           
+|Fucose                | 1,10   | 0,18  | 3,61 g                              | 2,3 mL            |           
+|L-Mannose             | 1,10   | 0,20  | 3,96 g                              | 2,3 mL            |           
+|Galactose             | 0,55   | 0,10  | 1,98 g                              | 2,3 mL            |           
+|Xylan (D-xylose)      | 0,002  | 0,40  | 8 g                                 | 2,3 mL            |             
+|Sodium alginate       | 0,022  | 0,0047| 0,09 g                              | 2,3 mL            |           
+|Methyl-cellulose      | 0,08   | 0,05  | 1,02 g                              | 2,3 mL            |           
+|Pectin                | 0,52   | 0,10  | 2 g                                 | 2,3 mL            |             
+|**Guanosine**         | 0,006  | 0,002 | 0,03 g                              | 2,3 mL            |           
+|Uracil                | 0,07   | 0,008 | 0,16 g                              | 2,3 mL            |           
+> Guanosine is on the freezer.
 
 ![RS medium NM](https://github.com/IBEMicrobeHub/culturing/assets/145544997/5c0e0f94-30f9-40d6-a7f6-b55aca9e02af)
 
-**A) Prepare the single stocks:**
+**A) Prepare the intermediate stocks from the single stocks:**
+
+1. Si & Fe+EDTA:
+* Weigh each ingredients and put them in a 50 mL falcon.
+> The nexts steps must be done under the chemical hood. 
+* Fill the falcon with NNM (not sterilized) till 50 mL.
+* Filter thought 0,22 µm and place it into a 100 mL bottle.
+
+2. NO3-PO4:
+* Weigh each ingredients and put them in a 50 mL falcon.
+> The nexts steps must be done under the chemical hood. 
+* Fill the falcon with NNM (not sterilized) till 50 mL.
+* Filter thought 0,22 µm and place it into a 100 mL bottle.
+
+3. Vitamins:
+> The vitamins stocks are in the freezer.
+> 
+> Under the chemical hood.
+* Add the amounts of each ingredients in a 50 mL falcon.
+* Fill the falcon with NNM (not sterilized) till 50 mL.
+* Filter thought 0,22 µm and place it into a 100 mL bottle.
+
+4. Amino acids:
+> The 2 amino acids stocks are in the fridge: 50X and 100X.
+> 
+> Under the chemical hood.
+* Add 2,25 mL of 50X amino acid stock in a 50 mL falcon.
+* Add 2,27 mL of 100X amino acid stock in the previous falcon.
+* Add 2,27 mL of L-glutamine from the freezer in the falcon.
+* Fill the falcon with NNM (not sterilized) till 50 mL.
+* Filter thought 0,22 µm and place it into a 100 mL bottle.
+
+5. High nutrient:
 
 
 **B) Prepare the Intermediate stocks:**
 
+1. Si & Fe+EDTA:
+
+2. NO3-PO4:
+
+3. Vitamins:
+
+4. Amino acids:
+
+5. High nutrient:
+
 
 **C) Prepare the final solution NM:**
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
