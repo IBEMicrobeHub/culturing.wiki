@@ -19,48 +19,48 @@ And it includes two parts:
 |CaCl2*2H2O     | 8,5           | 1,2   |
 |NaHCO3         | 2,4           | 0,2   |
 
-| Minor Elements| mmol/Kg       | g/L   |
-| ------------- |:-------------:| -----:|
-NaBr | 0,01 | 0,001
-H3BO3 | 0,1 | 0,01
-SrCl2*6H2O | 0,1 | 0,03
-NaF | 0,01 | 0,0004
-RbCl | 0,001 | 0,0001
-LiCl*H2O | 0,02 | 0,001
-ZnCl2 | 0,00004 | 0,00001
-KI | 0,0002 | 0,00003
+| Minor Elements| mmol/Kg       | g/L    |
+| ------------- |:-------------:| -----: |
+|NaBr           | 0,01          | 0,001  |
+|H3BO3          | 0,1           | 0,01   |
+|SrCl2*6H2O     | 0,1           | 0,03   |
+|NaF            | 0,01          | 0,0004 |
+|RbCl           | 0,001         | 0,0001 |
+|LiCl*H2O       | 0,02          | 0,001  |
+|ZnCl2          | 0,00004       | 0,00001|
+|KI             | 0,0002        | 0,00003|
 
-| Minor Elements (others)| mmol/Kg       | g/L   |
-| ------------- |:-------------:| -----:|
-AlCl3*6H2O | 0,000001 | 0,0000003
-Na2SiO3*5H2O | 0,005 | 0,001
+| Minor Elements (others)| mmol/Kg       | g/L      |
+| -----------------------|:-------------:| --------:|
+|AlCl3*6H2O              | 0,000001      | 0,0000003|
+|Na2SiO3*5H2O            | 0,005         | 0,001    |
 
-| Trace Elements| mmol/Kg       | g/L   |
-| ------------- |:-------------:| -----:|
-FeCl3*6H2O | 0,0000001 | 0,00000003
-Na2EDTA*2H2O | 0,0000001 | 0,00000004
-MnCl2*4H2O | 0,000001 | 0,0000002
-ZnSO4*7H2O | 0,0001 | 0,00002
-CoCl2*6H2O | 0,00000004 | 0,00000001
-CuSO4*5H2O | 0,00001 | 0,000003
-NiSO4*6H2O | 0,000004 | 0,000001
-Na2MoO4*2H2O | 0,0001 | 0,00002
-H2SeO3 | 0,00001 | 0,000001
-Na3VO4 | 0,00004 | 0,00002
-K2CrO4 | 0,000003 | 0,000001
-
-| Heavy Metals| mmol/Kg       | g/L   |
-| ------------- |:-------------:| -----:|
-BaCO3 | 0,00004 | 0,00001
-Cd(NO3)2*4H2O | 0,0000001 | 0,0000001
-PbCl2 | 0,0000001 | 0,00000002
-AgNO3 | 0,00000001 | 0,000000002
-TiCl3 | 0,00000001 | 0,000000002
+| Trace Elements| mmol/Kg       | g/L       |
+| ------------- |:-------------:| ---------:|
+|FeCl3*6H2O     | 0,0000001     | 0,00000003|
+|Na2EDTA*2H2O   | 0,0000001     | 0,00000004|
+|MnCl2*4H2O     | 0,000001      | 0,0000002 |
+|ZnSO4*7H2O     | 0,0001        | 0,00002   |
+|CoCl2*6H2O     | 0,00000004    | 0,00000001|
+|CuSO4*5H2O     | 0,00001       | 0,000003  |
+|NiSO4*6H2O     | 0,000004      | 0,000001  |
+|Na2MoO4*2H2O   | 0,0001        | 0,00002   |
+|H2SeO3         | 0,00001       | 0,000001  |
+|Na3VO4         | 0,00004       | 0,00002   |
+|K2CrO4         | 0,000003      | 0,000001  |
+ 
+| Heavy Metals  | mmol/Kg       | g/L        |
+| ------------- |:-------------:| ---------: |
+|BaCO3          | 0,00004       | 0,00001    |
+|Cd(NO3)2*4H2O  | 0,0000001     | 0,0000001  |
+|PbCl2          | 0,0000001     | 0,00000002 |
+|AgNO3          | 0,00000001    | 0,000000002|
+|TiCl3          | 0,00000001    | 0,000000002|
 
 ![RS medium NNM](https://github.com/IBEMicrobeHub/culturing/assets/145544997/712681ee-7f60-4916-a73c-ecbf3013d533)
 
 **A) Ingredient phase:**
-1. For the ingredients indicated with "Stock solution", prepare stock solutions in H2O at the specified concentration and autoclave to sterilize. Except for the stock solution of **BaCO3**, which should be filter sterilized with a 0.22 µm pore size. 
+1. For the ingredients indicated with "Stock solution", prepare stock solutions in H2O at the specified concentration and autoclave to sterilize. Except for the stock solution of **BaCO3**, which should be filter sterilized with a 0,22 µm pore size. 
 > Store stock solutions at room temperature (RT). 
 > 
 > Heavy metal stock solutions should be stored in the dark at RT.
@@ -72,9 +72,9 @@ TiCl3 | 0,00000001 | 0,000000002
 4. Replace the normal cap of the 2 liter bottle with a GL45 screw cap (which has two pass-through connections for flexible plastic tubes).
 5. Attach a plastic tube to one of the connections on the inside of the cap. The tube should be long enough such that one end reaches inside the liquid in the bottle. This will be the tube through which CO2 and air will flow into the liquid.
 6. Still working on the inflow of CO2/air, attach a short piece of plastic tubing to the corresponding connector on the top of the cap, and insert an 0.1 µm autoclavable filter into the tube.
-7.  Still working on the inflow of CO2/air, attach another small piece of plastic tubing to the open end of the 0.1 µm filter from the previous step. Attach an autoclavable filter with 0.2 µm pore size to this tube.
-8. Still working on the inflow of CO2/air, attach a long piece of plastic tubing to the open end of the 0.2 µm filter from the previous step. This tube will attach to the supply of CO2 or air in the sparging step.
-9. Changing to work on the outflow of excess CO2/air, attach a small piece of plastic tubing to the connection on the top of the cap. Attach an autoclavable filter with 0.2 µm pore size to this tube.
+7.  Still working on the inflow of CO2/air, attach another small piece of plastic tubing to the open end of the 0.1 µm filter from the previous step. Attach an autoclavable filter with 0,2 µm pore size to this tube.
+8. Still working on the inflow of CO2/air, attach a long piece of plastic tubing to the open end of the 0,2 µm filter from the previous step. This tube will attach to the supply of CO2 or air in the sparging step.
+9. Changing to work on the outflow of excess CO2/air, attach a small piece of plastic tubing to the connection on the top of the cap. Attach an autoclavable filter with 0,2 µm pore size to this tube.
 10. Autoclave the 2 liter bottle, containing 1 liter of liquid, with the attached sparging apparatus. Let sit until cool.
 
 **C) Sparge CO2 and air phase:**
@@ -89,77 +89,80 @@ TiCl3 | 0,00000001 | 0,000000002
 
 ## 2) NUTRIENT MEDIUM (NM)
 **INGREDIENTS:**
-| Si and Fe+EDTA| mmol/Kg       | g/L   |SINGLE STOCKS  |INTERMEDIATE STOCKS (50mL)|
-| ------------- |:-------------:| -----:| -------------       |:-------------:    |
-Na2SiO3*5H2O | 0,106 | 0,02|   | 2,27 
-FeCl3*6H2O | 0,0117 | 0,003 | | 2,27 
-Na2EDTA*2H2O | 0,0117 | 0,004 |  | 2,27 
+| Si&Fe+EDTA (Fridge)| mmol/Kg| g/L   |SINGLE STOCKS [g (x400) in 50 mL NNM]|INTERMEDIATE STOCKS (50mL)|
+| -------------------|:------:| -----:| ----------------------              |:-------------:           |
+|Na2SiO3*5H2O        | 0,106  | 0,02  | 0,45 g                              | 2,27 mL
+|FeCl3*6H2O          | 0,0117 | 0,003 | 0,06 g                              | 2,27 mL
+|Na2EDTA*2H2O        | 0,0117 | 0,004 | 0,09 g                              | 2,27 mL
+   
+| NO3-PO4 (Room TºC)| mmol/Kg  | g/L  |SINGLE STOCKS [g (x400) in 50 mL NNM]|INTERMEDIATE STOCKS (50mL)|
+| ----------------- |:--------:| ----:|--------------------------           |:--------------------:    |
+|NaNO3              | 0,88     | 0,08 | 1,50 g                              | 2,27 mL                  |
+|NaH2PO4*H2O        | 0,36     | 0,1  | 1 g                                 | 2,27 mL                  |
+|K2HPO4             | 0,57     | 0,1  | 2 g                                 | 2,27 mL                  |
+|NH4Cl              | 0,05     | 0,003| 0,05 g                              | 2,27 mL                  |
 
-| NO3-PO4| mmol/Kg       | g/L   |SINGLE STOCKS |INTERMEDIATE STOCKS|
-| ------------- |:-------------:| -----:|-------------           |:-------------:    |
-NaNO3 | 0,88 | 0,08 | 
-NaH2PO4*H2O | 0,36 |  
-K2HPO4 | 0,57 | 0,1 |
-NH4Cl | 0,05 | 0,003 |
+| Vitamins (Freezer)                       | mmol/Kg | g/L     |INTERMEDIATE STOCKS (µL)|
+| ---------------------------------------- |:-------:| -------:|------------------------|
+|Thiamine HCl (B1)                         | 0,01    | 0,002   | 4,5                    |
+|Biotin (B8)                               | 0,000004| 0,000001| 4,5                    |
+|Cyanocobalamin (B12)                      | 0,000001| 0,000001| 4,5                    |
+|Folic acid (Folate) (B9)                  | 0,000004| 0,000002| 4,5                    |
+|Pyridoxine (B6)                           | 0,0005  | 0,0001  | 4,5                    |
+|Riboflavin (B2)                           | 0,0004  | 0,0002  | 4,5                    |
+|Niacin (B3)                               | 0,001   | 0,0001  | 4,5                    |
+|D-pantothenate acid hemicalcium salt (B5) | 0,0004  | 0,0002  | 4,5                    |
+|Myo-Inositol (B7)                         | 0,01    | 0,001   | 4,5                    |
+|4-Aminobenzoic acid                       | 0,0001  | 0,000008| 4,5                    |
 
-| Vitamins| mmol/Kg       | g/L   |SINGLE STOCKS |INTERMEDIATE STOCKS|
-| ------------- |:-------------:| -----:|-------------            |:-------------:    |
-Thiamine HCl (B1) | 0,01 | 0,002
-Biotin (B8) | 0,000004 | 0,000001
-Cyanocobalamin (B12) | 0,000001 | 0,000001
-Folic acid (Folate) (B9) | 0,000004 | 0,000002
-Pyridoxine (B6) | 0,0005 | 0,0001
-Riboflavin (B2) | 0,0004 | 0,0002
-Niacin (B3) | 0,001 | 0,0001
-D-pantothenate acid hemicalcium salt (B5) | 0,0004 | 0,0002
-Myo-Inositol (B7) | 0,01 | 0,001
-4-Aminobenzoic acid | 0,0001 | 0,000008
+| Amino acids with L-glutamine (Fridge)| mmol/Kg| g/L |INTERMEDIATE STOCKS            |
+| ------------------------------------ |:------:| ---:|:-------------------------:    |
+|L-Alanine                             | 0,39   | 0,03| 2,25 mL (50X) & 2,27 mL (100X)|
+|Arginine                              | 0,16   | 0,03| "                      "      |
+|Cysteine HCl                          | 0,22   | 0,03| "                      "      |
+|Glycine                               | 0,47   | 0,03| "                      "      |
+|Histidine                             | 0,22   | 0,03| "                      "      |
+|L-Isoleucine                          | 0,27   | 0,03| "                      "      |
+|L-Leucine                             | 0,27   | 0,03| "                      "      |
+|Lysine HCl                            | 0,24   | 0,04| "                      "      |
+|L-Methionine                          | 0,23   | 0,03| "                      "      |
+|L-Phenylalanine                       | 0,21   | 0,03| "                      "      |
+|L-Proline                             | 0,30   | 0,04| "                      "      |
+|L-Threonine                           | 0,29   | 0,04| "                      "      |
+|L-Tryptophan                          | 0,22   | 0,05| "                      "      |
+|L-Tyrosine                            | 0,19   | 0,04| "                      "      |
+|L-Valine                              | 0,30   | 0,03| "                      "      |
+|L-Asparagine *H2O                     | 0,34   | 0,04| "                      "      |
+|Aspartate                             | 0,27   | 0,04| "                      "      |
+|Glutamate                             | 0,24   | 0,04| "                      "      |
+|Serine                                | 0,33   | 0,03| "                      "      |
+|*L-Glutamine* (Freezer)               | 0,24   | 0,03| 2,27 mL                       |
+> There are 2 stocks (50X & 100X) in the fridge with all the amino acids, less *L-Glutamine*. Add 2,25 mL of the 50X stock, and then, 2,27 mL of 100X stock. At the end, add 2,27 mL of *L-glutamine*. 
 
-| Amino acids with L-glutamine| mmol/Kg       | g/L   |SINGLE STOCKS |INTERMEDIATE STOCKS|
-| ------------- |:-------------:| -----:|-------------            |:-------------:    |
-L-Alanine | 0,39 | 0,03
-Arginine | 0,16 | 0,03
-Cysteine HCl | 0,22 | 0,03
-Glycine | 0,47 | 0,03
-Histidine | 0,22 | 0,03
-L-Isoleucine | 0,27 | 0,03
-L-Leucine | 0,27 | 0,03
-Lysine HCl | 0,24 | 0,04
-L-Methionine | 0,23 | 0,03
-L-Phenylalanine | 0,21 | 0,03
-L-Proline | 0,30 | 0,04
-L-Threonine | 0,29 | 0,04
-L-Tryptophan | 0,22 | 0,05
-L-Tyrosine | 0,19 | 0,04
-L-Valine | 0,30 | 0,03
-L-Asparagine *H2O | 0,34 | 0,04
-Aspartate | 0,27 | 0,04
-Glutamate | 0,24 | 0,04
-Serine | 0,33 | 0,03
-*L-Glutamine* | 0,24 | 0,03
 
-| High Nutrient | mmol/Kg       | g/L   |SINGLE STOCKS|INTERMEDIATE STOCKS|
-| ------------- |:-------------:| -----:|------------ |:-------------:    |
-Glycerol | 0,50 | 0,05
-Sodium pyruvate | 0,90 | 0,10
-D-glucose | 0,55 | 0,10
-N-acetylD-glucosamine | 0,36 | 0,08
-D-Ribose | 0,67 | 0,10
-Sodium succinate | 0,84 | 0,14
-y-aminobutyric acid | 0,75 | 0,08
-Sodium acetate | 0,75 | 0,06
-Decanoic acid | 0,002 | 0,0003
-L-Arabinose | 0,44 | 0,07
-L-Rhamnose | 0,55 | 0,09
-Fucose | 1,10 | 0,18
-L-Mannose | 1,10 | 0,20
-Galactose | 0,55 | 0,10
-Xylan (D-xylose) | 0,002 | 0,40
-Sodium alginate | 0,022 | 0,0047
-Methyl-cellulose | 0,08 | 0,05
-Pectin | 0,52 | 0,10
-Guanosine | 0,006 | 0,002
-Uracil | 0,07 | 0,008
+| High Nutrient        | mmol/Kg| g/L   |SINGLE STOCKS|INTERMEDIATE STOCKS|
+| -------------------- |:------:| -----:|------------ |:-------------:    |
+|Glycerol              | 0,50   | 0,05
+|Sodium pyruvate       | 0,90   | 0,10
+|D-glucose             | 0,55   | 0,10
+|N-acetylD-glucosamine | 0,36   | 0,08
+|D-Ribose              | 0,67   | 0,10
+|Sodium succinate      | 0,84   | 0,14
+|y-aminobutyric acid   | 0,75   | 0,08
+|Sodium acetate        | 0,75   | 0,06
+|Decanoic acid         | 0,002  | 0,0003
+|L-Arabinose           | 0,44   | 0,07
+|L-Rhamnose            | 0,55   | 0,09
+|Fucose                | 1,10   | 0,18
+|L-Mannose             | 1,10   | 0,20
+|Galactose             | 0,55   | 0,10
+|Xylan (D-xylose)      | 0,002  | 0,40
+|Sodium alginate       | 0,022  | 0,0047
+|Methyl-cellulose      | 0,08   | 0,05
+|Pectin                | 0,52   | 0,10
+|**Guanosine**         | 0,006  | 0,002
+|Uracil                | 0,07   | 0,008
+
 
 ![RS medium NM](https://github.com/IBEMicrobeHub/culturing/assets/145544997/5c0e0f94-30f9-40d6-a7f6-b55aca9e02af)
 
