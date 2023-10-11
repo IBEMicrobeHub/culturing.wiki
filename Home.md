@@ -40,7 +40,9 @@
 # Culture Protocols
 * [Blanes Plankton Isolation (BPI)](https://github.com/IBEMicrobeHub/culturing/wiki/Blanes-Plankton-Isolation-(BPI))
 * [Coral Bacteria Culturing](https://github.com/IBEMicrobeHub/culturing/wiki/Coral-Bacteria-Culturing)
+* [Cryopreserving protists - BEAP Lab](https://github.com/IBEMicrobeHub/culturing/wiki/Cryopreserving-Protists-%E2%80%90-BEAP-Lab)
 * [Cryopreserving protists - JdC Lab](https://github.com/IBEMicrobeHub/culturing/wiki/Cryopreserving-Protists-%E2%80%90-JdC-Lab)
+* [Cryopreserving protists - MCG Lab](https://github.com/IBEMicrobeHub/culturing/wiki/Cryopreserving-Protists-%E2%80%90-MCG-Lab)
 ***
 
 
