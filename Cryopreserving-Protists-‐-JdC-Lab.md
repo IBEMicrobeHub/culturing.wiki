@@ -1,10 +1,11 @@
-# Cryopreservation Protist (Javier del Campo Lab)
+# Cryopreserving Protists - Javier del Campo Lab
 
 Many flagellates and amoeboflagellates may be frozen using 10% DMSO in the regular culturing medium.
 
 **Materials:**
 
 **Method:**
+
 1. When cultures reach peak density, place the culture on ice for 5-10 minutes.
 2. Then invert the culture multiple times to dislodge any attached cells.
 > Please note that icing and agitation are not always necessary.
