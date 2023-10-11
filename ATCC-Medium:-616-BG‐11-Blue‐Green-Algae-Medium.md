@@ -29,4 +29,4 @@
 **Method:**
 1. Prepare the trace metal mix A5.
 2. Prepare the medium.
-
+> The pH should be 7,1 after sterilization.
