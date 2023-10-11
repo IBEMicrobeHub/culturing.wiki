@@ -43,8 +43,8 @@ Always working under the biological hood.
 12. Store Mr Frosty at -80ºC overnight.
 
 At this point decide whether to store your sample:
-* At -80ºC: follow section [B. Freezing at -80ºC](https://github.com/IBEMicrobeHub/culturing/wiki/Cryopreserving-Protists-%E2%80%90-BEAP-Lab#b-freezing-at--80%C2%BAc) and [C. Recovery the samples from -80ºC]().
-* Into the Liquid nitrogen (LN2): follow section 4. Move the samples from -80C to the Liquid Nitrogen dewar + 5. Recovery the sample from LN2.
+* At -80ºC: follow section [B. Freezing at -80ºC](https://github.com/IBEMicrobeHub/culturing/wiki/Cryopreserving-Protists-%E2%80%90-BEAP-Lab#b-freezing-at--80%C2%BAc) and [C. Recovery the samples from -80ºC](https://github.com/IBEMicrobeHub/culturing/wiki/Cryopreserving-Protists-%E2%80%90-BEAP-Lab#c-recovery-the-samples-from--80%C2%BAc).
+* Into the Liquid nitrogen (LN2): follow section [D. Move the samples from -80ºC to the Liquid Nitrogen dewar](https://github.com/IBEMicrobeHub/culturing/wiki/Cryopreserving-Protists-%E2%80%90-BEAP-Lab#d-move-the-samples-from--80%C2%BAc-to-the-liquid-nitrogen-dewar) and [E. Recovery the samples from Liquid Nitrogen](https://github.com/IBEMicrobeHub/culturing/wiki/Cryopreserving-Protists-%E2%80%90-BEAP-Lab#e-recovery-the-samples-from-liquid-nitrogen).
 
 ### B. Freezing at -80ºC:
 
