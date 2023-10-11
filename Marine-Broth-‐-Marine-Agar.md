@@ -6,7 +6,7 @@
 * Filters 0,22 µm.
 
 **Method:**
-1. Suspend 37.4 g of Marine Broth powder in 1 L of distilled water.
+1. Suspend 37,4 g of Marine Broth powder in 1 L of distilled water.
 2. Heat with frequent agitation and boil for 1 minute.
 3. Allow to cool and filter through 0.22µm membrane filter.
 4. Autoclave for 15 minutes at 121ºC.
