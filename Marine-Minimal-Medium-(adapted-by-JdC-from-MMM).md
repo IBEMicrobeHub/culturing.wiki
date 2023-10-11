@@ -13,5 +13,5 @@
 > *0,952 mM para a medio limitado de N [0.05 g/1000 mL].
 
 **Method:**
-1. Prepare the [Eleven Salts Solution (ESS)]().
+1. Prepare the [Eleven Salts Solution (ESS)](https://github.com/IBEMicrobeHub/culturing/wiki/Eleven-Salts-Solution-(adapted-by-JdC-from-NSS)#eleven-salts-solution-adapted-by-jdc-from-nine-salts-solution-nss).
 2. Prepare the Marine Minimal Medium following the ingredients table.
