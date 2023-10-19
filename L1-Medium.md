@@ -2,12 +2,16 @@
 
 To enriched seawater medium is based upon f/2 medium (Guillard & Ryther 1962) but as additional trace metals. It is a general marine medium for growing coastal algae.
 
-**INGREDIENTS**
-* Seawater.
-* dH2O.
-* Filters 0,22 um.
+Protocol: [L1 _ Roscoff Culture Collection.pdf](https://github.com/IBEMicrobeHub/culturing/files/13041387/L1._.Roscoff.Culture.Collection.pdf)
 
-> Table 1
+> BEAP lab tables [adapted to prepare less quantity of stocks (50 mL)]: [L1 Medium.pdf](https://github.com/IBEMicrobeHub/culturing/files/13041498/L1.Medium.-.Folha1.pdf)
+
+**INGREDIENTS**
+* Artificial/natural Seawater.
+* dH2O.
+* Filters 0,22 µm.
+
+> Table 1 
 
 | Elements                | Stock Solution        | Quantity | Molar Concentration in Final Medium |
 | ------------------------|-----------------------|----------|-------------------------------------|
@@ -43,30 +47,31 @@ To enriched seawater medium is based upon f/2 medium (Guillard & Ryther 1962) bu
 |Biotin (Vit. H)           | 0,1 g/L dH2O             | 10 mL    | 2,05 x 10^-9 M                      |
 |Cyanocobalamin (Vit. B12) | 1 g/L dH2O               | 1 mL     | 3,69 x 10^-10 M                     |
 
+
 **METHOD**
 
-1. Prepare the L1 trace element solution: 
-* To 950 mL dH2O add the following components (table 2).
+1. Prepare the L1 trace element solution (table 2): 
+* To 950 mL dH2O add the following components.
 * Bring the final volume to 1 L with dH2O.
 * Autoclave.
 
-2. Prepare the f/2 vitamin solution:
+2. Prepare the f/2 vitamin solution (table 3):
 * First, prepare the primary stocks solutions.
 * To prepare the final vitamin solution, begin with 950 mL of dH2O. 
 * Dissolve the thiamine.
-* Add the amounts of primary stocks (table 3).
+* Add the amounts of primary stocks.
 * Bring the final volume to 1L with dH2O.
 > At National Center for Marine Algae and Microbiota (NCMA) autoclave the solution.
 * Store in refrigerator or freezer.
 
 3. Final L1 medium:
-* In a 950 mL of filtered natural seawater, add the quantity of each component (table 1).
-* Bring the final volume to 1 L using filtered natural seawater.
-* Autoclave.
+* In a 950 mL of filtered artificial/natural seawater, add the quantity of each component (table 1).
+* Bring the final volume to 1 L using filtered artificial/natural seawater.
+* Autoclave 20 min at 100ºC.
+* Let it cool before adjusting the pH.
 > Final pH should be 8 to 8,2.
-
-
-> There're the [BEAP lab tables](https://docs.google.com/spreadsheets/d/1iwSG4wQf3CPRWS8tWROsLW3JE0MWuG7fvhGyOlL7TwQ/edit#gid=0). They differ a bit. 
+* Filter (0,22 µm) under the hood.
+* Store in RT.
 
 ### Culture List:
 * *Aureococcus anophagefferens*: 18ºC.
