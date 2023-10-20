@@ -2,6 +2,7 @@
 * dH2O
 
 > Table 1
+
 |MBL Medium       |g in 1L of stock       |mL in 1L of MBL medium|
 |-----------------|-----------------------|----------------------|
 |1. CaCl2·2H2O    | 36,76 g               | 1 mL                 |
@@ -18,6 +19,7 @@
 
 *(1) Metal mix:*
 > Table 2
+
 |9. Metal Mix    |g in 1L of stock       |
 |----------------|-----------------------|
 |CuSO4·5H2O      | 0,010 g               |
@@ -28,6 +30,7 @@
 
 *(2) Vitamin stock:*
 > Table 3
+
 |10. Vitamin Stock   |g in 1L of stock       |mL in 1L of MBL medium|
 |--------------------|-----------------------|----------------------|
 |Cyanocobalamin (B12)| 0,0005 g              | 1 mL                 |
