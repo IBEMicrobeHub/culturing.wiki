@@ -33,8 +33,9 @@
 ***
 
 ### Culture list:
-* *Abeoforma whisleri*: 17ºC. 
+* *Abeoforma whisleri*: 17ºC/Dark. 
 * *Corallochytrium limacisporum*: 23ºC.
 * *Creolimax fragantissima*: 12ºC.
 * *Pigoraptor chileana*: 17ºC.
+* *Pirun gemmata*: 17ºC/Dark.
 * *Sphaeroforma arctica*: 12ºC
