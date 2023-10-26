@@ -32,9 +32,9 @@
 * [Marine Minimal Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Marine-Minimal-Medium-(adapted-by-JdC-from-MMM))- Adapted by JdC
 * [Mineral Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Mineral-Medium)
 * [Sea Water Yeast Peptone Agar](https://github.com/IBEMicrobeHub/culturing/wiki/Sea-Water-Yeast-Peptone-Agar)
-* [Thiosulfate Citrate B
-ile Salt Agar](https://github.com/IBEMicrobeHub/culturing/wiki/Thiosulfate-Citrate-Bile-Salt-Agar)
-z## Others
+* [Thiosulfate Citrate Bile Salt Agar](https://github.com/IBEMicrobeHub/culturing/wiki/Thiosulfate-Citrate-Bile-Salt-Agar)
+
+## Others
 * [Artificial Seawater Prep](https://github.com/IBEMicrobeHub/culturing/wiki/Artificial-Seawater-Prep)
 
 
