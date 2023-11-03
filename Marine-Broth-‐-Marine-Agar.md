@@ -8,8 +8,9 @@
 **Method:**
 1. Suspend 37,4 g of Marine Broth powder in 1 L of distilled water.
 2. Heat with frequent agitation and boil for 1 minute.
-3. Allow to cool and filter through 0,22µm membrane filter.
-4. Autoclave for 15 minutes at 121ºC.
+> This step is to dissolve the Marine Broth powder, so it's not a problem if it doesn't boil for 1 min.
+3. Autoclave for 15 minutes at 121ºC.
+4. Allow to cool and filter through 0,22µm membrane filter.
 5. Store at 4ºC.
 
 # Marine Agar 01-291
