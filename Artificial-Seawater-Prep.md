@@ -1,7 +1,7 @@
 # ARTIFICIAL SEAWATER
 **Ingredients:**
-* Sea salt (Instant ocean, Aquarium Systems).
-* mQ water.
+* 36 g of Sea salt (Instant ocean, Aquarium Systems).
+* 1 L of mQ water.
 * Filter 0,22µm.
 
 **Method:**
