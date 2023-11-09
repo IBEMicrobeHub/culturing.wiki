@@ -5,7 +5,7 @@
 * Filter 0,22µm.
 
 **Method:**
-1. Suspend 36 g of sea salt in 500 mL of mQ water.
+1. Suspend 36 g of sea salt in 1 L of mQ water.
 2. Filter through 0.22µm sterile membrane filter.
 
 > No need to autoclave but filter under the hood and UV turned on.
