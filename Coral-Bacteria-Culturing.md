@@ -216,6 +216,4 @@ Phylum (a), order (b), and genus (C) level profiles of coral-associated bacteria
 
 **2.** Freeze the glycerol stock tube at -80°C
 
-## [Molecular Barcoding](https://github.com/delCampoLab/notebook/wiki/Sanger-16S-rRNA-Amplification)
-
 ## [Culture Media Recipes](https://github.com/delCampoLab/notebook/wiki/Culture-Media-Recipes)
