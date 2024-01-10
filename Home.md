@@ -27,7 +27,6 @@
 ## Bacteria Media
 * [ATCC Medium: 616 BG-11 Blue-Green Algae Medium](https://github.com/IBEMicrobeHub/culturing/wiki/ATCC-Medium:-616-BG%E2%80%9011-Blue%E2%80%90Green-Algae-Medium)
 * [Coral Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Coral-Media)
-* [Eleven Salts Solution](https://github.com/IBEMicrobeHub/culturing/wiki/Eleven-Salts-Solution-(adapted-by-JdC-from-NSS))- Adapted by JdC
 * [Marine Broth 2216 - Marine Agar 2216](https://github.com/IBEMicrobeHub/culturing/wiki/Marine-Broth-2216-%E2%80%90-Marine-Agar-2216)
 * [Marine Minimal Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Marine-Minimal-Medium-(adapted-by-JdC-from-MMM))- Adapted by JdC
 * [Mineral Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Mineral-Medium)
@@ -36,6 +35,7 @@
 
 ## Others
 * [Artificial Seawater Prep](https://github.com/IBEMicrobeHub/culturing/wiki/Artificial-Seawater-Prep)
+* [Eleven Salts Solution](https://github.com/IBEMicrobeHub/culturing/wiki/Eleven-Salts-Solution-(adapted-by-JdC-from-NSS))- Adapted by JdC
 
 
 ***
