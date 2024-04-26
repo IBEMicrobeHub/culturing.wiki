@@ -23,7 +23,7 @@
 * [Salpingoeca napiformis Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Salpingoeca-napiformis-Medium)
 * [Yeast Standard Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Yeast-Standart-Medium)
 * [YPPD Medium](https://github.com/IBEMicrobeHub/culturing/wiki/YPPD-Medium)
-* [Symbiodineacae Solid Media](https://github.com/IBEMicrobeHub/culturing/wiki/Solid-Growth-Substrate-for-Symbiodiniaceae)
+* [Symbiodineacae Solid Medium](https://github.com/IBEMicrobeHub/culturing/wiki/Solid-Growth-Substrate-for-Symbiodiniaceae)
 
 ## Bacteria Media
 * [ATCC Medium: 616 BG-11 Blue-Green Algae Medium](https://github.com/IBEMicrobeHub/culturing/wiki/ATCC-Medium:-616-BG%E2%80%9011-Blue%E2%80%90Green-Algae-Medium)
